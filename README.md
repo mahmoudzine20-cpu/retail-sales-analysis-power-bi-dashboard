@@ -236,7 +236,7 @@ Static previews are available in the `Screenshots/` folder.
 
 ## 👤 Author
 
-**[Your Name]** – Data Analyst
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) • 💻 [GitHub](https://github.com/your-username)
+**[mahmoud zain]** – Aspiring Data Analyst
+🔗 [LinkedIn](https://www.linkedin.com/in/mahmoud-zine-2003b638b/) · 💻 [GitHub](https://github.com/mahmoudzine20-cpu)
 
 ⭐ If you found this project useful, feel free to star the repository.
