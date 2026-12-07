@@ -68,7 +68,8 @@ The dashboard compares current-year sales with the previous year (**Sales LY**) 
 
 ## 🖼 Dashboard Preview
 
-![Retail Sales Dashboard](Screenshots/dashboard.png)
+<img width="701" height="339" alt="لقطة شاشة 2026-12-07 223231" src="https://github.com/user-attachments/assets/36e76950-3619-46af-ae7a-2a2706444959" />
+
 
 ---
 
@@ -140,7 +141,8 @@ Values shown for the **2025** view with no category or region filter:
 
 The model follows a **star schema**: one central **fact table** connected to four **dimension tables** through one-to-many (1:*) relationships.
 
-![Data Model](Screenshots/data_model.png)
+<img width="415" height="315" alt="لقطة شاشة 2026-12-07 221537" src="https://github.com/user-attachments/assets/76517ac1-3db8-4f39-ad71-c4edeeb153c0" />
+
 
 ### Tables
 
