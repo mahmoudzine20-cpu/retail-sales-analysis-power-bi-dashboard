@@ -211,7 +211,7 @@ retail-sales-analysis-power-bi-dashboard/
 
 1. **Clone or download** this repository:
    ```bash
-   git clone https://github.com/<your-username>/retail-sales-analysis-power-bi-dashboard.git
+   git clone https://github.com/mahmoudzine20-cpu/retail-sales-analysis-power-bi-dashboard.git
    ```
 2. Install **[Power BI Desktop](https://powerbi.microsoft.com/desktop/)** (free, Windows).
 3. Open `Dashboard/Retail_Sales_Analysis_Dashboard.pbix`.
